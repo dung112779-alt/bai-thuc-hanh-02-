@@ -1,0 +1,22 @@
+#include <stdio.h>
+#include <stdlib.h>
+int main()
+{
+    float *a,*b;
+    int n,m,i,j;
+    scanf ("%d%d",&n,&m);
+    a=(float *)malloc(n*sizeof(float));
+    b=(float *)malloc(m*sizeof(float));
+    for (i=0;i<n;i++){
+        for(j=0;j<m;j++){
+    printf ("a[%d][%d]",i,j);
+    scanf ("%f",&a[i]);
+    }
+    }
+for(i=0;i<n;i++){
+    for(j=0;j<m;j++){
+printf ("%.2f ",a[i]);}
+}
+return 0;
+    
+}
